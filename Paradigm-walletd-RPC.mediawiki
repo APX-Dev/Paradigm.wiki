@@ -1,4 +1,4 @@
-paradigm RPC Wallet is a HTTP server which provides JSON 2.0 RPC interface for paradigm payment operations and address management. paradigm RPC Wallet allows you to accept incoming payments, generate an address for each user via paradigm RPC Wallet JSON RPC API and much more. [[RPC Wallet API]] page contains detailed description of every method. 
+Paradigm RPC Wallet is a HTTP server which provides JSON 2.0 RPC interface for paradigm payment operations and address management. paradigm RPC Wallet allows you to accept incoming payments, generate an address for each user via paradigm RPC Wallet JSON RPC API and much more. [[RPC Wallet API]] page contains detailed description of every method. 
 
 == Download paradigm RPC Wallet ==
  

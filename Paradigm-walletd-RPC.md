@@ -1,10 +1,10 @@
-Paradigm RPC Wallet is a HTTP server which provides JSON 2.0 RPC interface for Paradigm payment operations and address management. Paradigm RPC Wallet allows you to accept incoming payments, generate an address for each user via Paradigm RPC Wallet JSON RPC API and much more. [[RPC Wallet API]] page contains detailed description of every method. 
+Karbowanec RPC Wallet is a HTTP server which provides JSON 2.0 RPC interface for Karbowanec payment operations and address management. Karbowanec RPC Wallet allows you to accept incoming payments, generate an address for each user via Karbowanec RPC Wallet JSON RPC API and much more. [[RPC Wallet API]] page contains detailed description of every method. 
 
-== Download Paradigm RPC Wallet ==
+== Download Karbowanec RPC Wallet ==
  
-To start integration process you should first download Paradigm RPC Wallet, you can find it here: http://Paradigm.com/#downloads
+To start integration process you should first download Karbowanec RPC Wallet, you can find it here: http://Karbowanec.com/#downloads
 
-You may also build RPC Wallet from source code: https://github.com/seredat/paradigm/
+You may also build RPC Wallet from source code: https://github.com/seredat/karbowanec/
 
 == Generate a new wallet ==
 
@@ -19,42 +19,42 @@ where:
 * '''<mypass>''' is a secret password for the new wallet file. Whichever you like;
 * '''--generate-container''' option tells RPC wallet to generate container file and exit.
 
-Note: if '''<mycontainer>''' exists Paradigm RPC Wallet will show you the notification and will ask you to provide a different name.
+Note: if '''<mycontainer>''' exists Karbowanec RPC Wallet will show you the notification and will ask you to provide a different name.
 
-If the operation was successful you will get a corresponding message with your new Paradigm address. At the same time Paradigm RPC Wallet will save your container on the local disk (in the same folder where Paradigm RPC Wallet is located) and shut down.
+If the operation was successful you will get a corresponding message with your new Karbowanec address. At the same time Karbowanec RPC Wallet will save your container on the local disk (in the same folder where Karbowanec RPC Wallet is located) and shut down.
 
-== Start Paradigm RPC Wallet ==
+== Start Karbowanec RPC Wallet ==
 
-There are two ways to start Paradigm RPC Wallet: 
+There are two ways to start Karbowanec RPC Wallet: 
 
 === Start with a remote connection to the Daemon ===
 
-Remote connection allows you to bind your Paradigm RPC Wallet to a remote Paradigm daemon (Paradigmd). You may establish Paradigm daemon on both local and remote machines and connect to. Such type of connection allows you to start Paradigm RPC Wallet on a relatively slow machine while heavy loaded daemon is going to work on a separate powerful server. 
+Remote connection allows you to bind your Karbowanec RPC Wallet to a remote Karbowanec daemon (Karbowanecd). You may establish Karbowanec daemon on both local and remote machines and connect to. Such type of connection allows you to start Karbowanec RPC Wallet on a relatively slow machine while heavy loaded daemon is going to work on a separate powerful server. 
 
 * For local daemons use localhost or 127.0.0.1 as an IP address.
 * For remote daemons specify the remote daemon's IP address.
 
-Default Paradigm daemon ports are 32347 and 32348. 
+Default Karbowanec daemon ports are 32347 and 32348. 
 
-Use the following command to start Paradigm RPC Wallet with a remote connection: 
+Use the following command to start Karbowanec RPC Wallet with a remote connection: 
 
  $ ./walletd --container-file=<mycontainer> --container-password=<mypass> --daemon-address=<remote_ip> --daemon-port=32347
 
-Note: Paradigm daemon (Paradigmd) should be running at the moment RPC wallet is starting in a remote connection mode.
+Note: Karbowanec daemon (Karbowanecd) should be running at the moment RPC wallet is starting in a remote connection mode.
 
-Note: Paradigm RPC Wallet will still provide some functionality even if Daemon server fails. For example, you will be able to generate addresses for your users.
+Note: Karbowanec RPC Wallet will still provide some functionality even if Daemon server fails. For example, you will be able to generate addresses for your users.
 
 === Start as in-process node ===
 
-You can also start Paradigm RPC Wallet with an in-process node. This allows you to start RPC Wallet out-of-box with no external daemon required. You will get a fully functional node for Paradigm network inside Paradigm RPC Wallet. You don't have to download or install anything besides Paradigm RPC Wallet. This approach will help reduce the overheads required for infrastructure maintenance.
+You can also start Karbowanec RPC Wallet with an in-process node. This allows you to start RPC Wallet out-of-box with no external daemon required. You will get a fully functional node for Karbowanec network inside Karbowanec RPC Wallet. You don't have to download or install anything besides Karbowanec RPC Wallet. This approach will help reduce the overheads required for infrastructure maintenance.
 
-Use the following command to start Paradigm RPC Wallet with an in-process node
+Use the following command to start Karbowanec RPC Wallet with an in-process node
 
  $ ./walletd --container-file=<mycontainer> --container-password=<mypass> --local
 
-=== Configure Paradigm RPC Wallet ===
+=== Configure Karbowanec RPC Wallet ===
 
-To configure RPC wallet you can use both command line and config file. Config file allows you to configure your settings only once and use "--config" option further. The command below launches Paradigm RPC Wallet with a specific config file:
+To configure RPC wallet you can use both command line and config file. Config file allows you to configure your settings only once and use "--config" option further. The command below launches Karbowanec RPC Wallet with a specific config file:
 
  $ ./walletd --config=/home/Downloads/myconfig.conf
 
@@ -62,7 +62,7 @@ To get help on available options run:
 
  $ ./walletd -h
 
-Please note, Paradigm RPC Wallet config file may consist only of these options:
+Please note, Karbowanec RPC Wallet config file may consist only of these options:
 
 {| cellspacing="0" cellpadding="5" border="1"
 ! Option
@@ -71,22 +71,22 @@ Please note, Paradigm RPC Wallet config file may consist only of these options:
 ! Console Example
 |-
 | bind-address
-| Which address to bind Paradigm RPC Wallet to. Default value is 0.0.0.0
+| Which address to bind Karbowanec RPC Wallet to. Default value is 0.0.0.0
 | bind-address = 127.0.0.1
 | --bind-address=127.0.0.1
 |-
 | bind-port
-| Which port to bind Paradigm RPC Wallet to. Default value is 8070
+| Which port to bind Karbowanec RPC Wallet to. Default value is 8070
 | bind-port = 8071
 | --bind-port=8071
 |-
 | daemon-address
-| Paradigm daemon (Paradigmd) address for remote daemon connection infrastructure
+| Karbowanec daemon (Karbowanecd) address for remote daemon connection infrastructure
 | daemon-address = 127.0.0.1
 | --daemon-address=127.0.0.1
 |- 
 | daemon-port
-| Paradigm daemon (Paradigmd) port for remote daemon connection infrastructure. Default Paradigm daemon ports are 32347 and 8081
+| Karbowanec daemon (Karbowanecd) port for remote daemon connection infrastructure. Default Karbowanec daemon ports are 32347 and 8081
 | daemon-port = 32347
 | --daemon-port=32347
 |-
@@ -106,7 +106,7 @@ Please note, Paradigm RPC Wallet config file may consist only of these options:
 | --log-file=mylog.log
 |- 
 | server-root
-| Working directory that you wish to use for Paradigm RPC Wallet. Default is current working directory.
+| Working directory that you wish to use for Karbowanec RPC Wallet. Default is current working directory.
 | server-root = /home/Downloads/RPCWallet
 | --server-root=/home/Downloads/RPCWallet
 |-
@@ -116,12 +116,12 @@ Please note, Paradigm RPC Wallet config file may consist only of these options:
 | --log-level=2
 |-
 | testnet
-| Allows you to run Paradigm RPC Wallet in testnet. 
+| Allows you to run Karbowanec RPC Wallet in testnet. 
 | testnet = no
 | --testnet=no
 |-
 | local
-| Option that allows you to start Paradigm RPC Wallet as an in-process node
+| Option that allows you to start Karbowanec RPC Wallet as an in-process node
 | local
 | --local
 |}
@@ -136,7 +136,7 @@ Here's an example of a config file:
  bind-port = 8050
  testnet = no
 
-You may specify Paradigm config directly through console arguments. Here's the same example as above in console: 
+You may specify Karbowanec config directly through console arguments. Here's the same example as above in console: 
 
  ./walletd --container-file=mycontainer --container-password=mypassword --daemon-port=32347 --bind-port=8050 --testnet=no
 
@@ -146,15 +146,15 @@ Note: options "container-file" and "container-password" should ALWAYS be set (in
 
 Note: "container-file" and "log-file" options are relative to "server-root". "server-root" default is the current working directory.
 
-== Run Paradigm RPC Wallet ==
+== Run Karbowanec RPC Wallet ==
 
-Paradigm RPC wallet can be started in both daemon and console modes. 
+Karbowanec RPC wallet can be started in both daemon and console modes. 
 
-* '''Daemon mode''' - Paradigm RPC Wallet is launched in the background, while you can continue to work with a console window. 
+* '''Daemon mode''' - Karbowanec RPC Wallet is launched in the background, while you can continue to work with a console window. 
 
-* '''Console mode''' - Paradigm RPC Wallet is launched and prints log messages on the screen.
+* '''Console mode''' - Karbowanec RPC Wallet is launched and prints log messages on the screen.
 
-Paradigm RPC wallet starts in console mode by default.
+Karbowanec RPC wallet starts in console mode by default.
 
 === Start as daemon (UNIX only) ===
 
@@ -174,7 +174,7 @@ To run RPC wallet as a service on Windows you have to do the following:
 
 A note for Windows Users: In case the server root in config file is not specified all paths should be ABSOLUTE. If you set server root you can use relative paths (relative to your server root);
 
-2. Register your Paradigm RPC Wallet as a service. To do so, run the following command as an ADMINISTRATOR:
+2. Register your Karbowanec RPC Wallet as a service. To do so, run the following command as an ADMINISTRATOR:
 
  walletd.exe --register-service
 
@@ -186,9 +186,9 @@ If you want to delete RPC wallet you have to unregister windows service first (i
 
  walletd.exe --unregister-service
 
-== Paradigm RPC Wallet JSON RPC API ==
+== Karbowanec RPC Wallet JSON RPC API ==
 
-Paradigm RPC Wallet API allows you to create addresses for your users, accept and send transactions and much more. 
+Karbowanec RPC Wallet API allows you to create addresses for your users, accept and send transactions and much more. 
 
-Detailed description for every Paradigm RPC Wallet API method can be found here: [[RPC Wallet API]]
+Detailed description for every Karbowanec RPC Wallet API method can be found here: [[RPC Wallet API]]
 
